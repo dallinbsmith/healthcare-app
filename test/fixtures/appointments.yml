@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  client: one
+  appointment_date: 2025-12-26
+  appointment_time: 2025-12-26 12:37:03
+  duration: 1
+  appointment_type: MyString
+  status: 1
+  notes: MyText
+
+two:
+  client: two
+  appointment_date: 2025-12-26
+  appointment_time: 2025-12-26 12:37:03
+  duration: 1
+  appointment_type: MyString
+  status: 1
+  notes: MyText
